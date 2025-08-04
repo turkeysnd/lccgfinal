@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>L&amp;C Consulting</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fafafa;
+    }
+    /* Navigation bar */
+    nav {
+      background-color: #ffffff;
+      color: #2e3b4e;
+      border-bottom: 1px solid #e6e6e6;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 2rem;
+      padding: 1rem;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    nav a {
+      color: #2e3b4e;
+      text-decoration: none;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      transition: color 0.2s ease-in-out;
+    }
+    nav a:hover {
+      color: #576c80;
+    }
+    /* Hero section */
+    .hero {
+      position: relative;
+      width: 100%;
+      overflow: hidden;
+    }
+    .hero img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .hero .overlay {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      text-align: center;
+      color: #ffffff;
+      padding: 2rem;
+      background: rgba(0, 0, 0, 0.4);
+      border-radius: 8px;
+    }
+    .hero .overlay h1 {
+      font-size: 3rem;
+      margin: 0;
+      font-weight: 700;
+    }
+    .hero .overlay p {
+      font-size: 1.5rem;
+      margin-top: 0.5rem;
+      line-height: 1.4;
+    }
+    /* Main content */
+    main {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 2rem 1rem;
+    }
+    section {
+      margin-bottom: 3rem;
+    }
+    section h2 {
+      font-size: 1.75rem;
+      margin-bottom: 1rem;
+      color: #2e3b4e;
+      border-bottom: 1px solid #e6e6e6;
+      padding-bottom: 0.5rem;
+    }
+    h3 {
+      margin-top: 1.5rem;
+      font-size: 1.3rem;
+      color: #2e3b4e;
+    }
+    /* List styling */
+    ul {
+      list-style: none;
+      padding-left: 0;
+    }
+    li {
+      margin-bottom: 0.5rem;
+      display: flex;
+      align-items: center;
+    }
+    .icons {
+      font-size: 1.2rem;
+      margin-right: 0.5rem;
+    }
+    /* Contact form styling */
+    form {
+      max-width: 600px;
+      margin-top: 1rem;
+    }
+    form div {
+      margin-bottom: 1rem;
+    }
+    form label {
+      font-weight: 600;
+      display: block;
+      margin-bottom: 0.25rem;
+    }
+    form input,
+    form textarea {
+      width: 100%;
+      padding: 0.6rem;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      box-sizing: border-box;
+      font-size: 1rem;
+    }
+    form button {
+      background-color: #2e3b4e;
+      color: #ffffff;
+      border: none;
+      padding: 0.75rem 1.5rem;
+      cursor: pointer;
+      border-radius: 4px;
+      font-weight: 600;
+      transition: background-color 0.2s ease-in-out;
+    }
+    form button:hover {
+      background-color: #476485;
+    }
+    /* Footer styling */
+    footer {
+      background-color: #2e3b4e;
+      color: #ffffff;
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <!-- Hero section with full image and overlay text -->
+  <div class="hero">
+    <img src="hero.png" alt="City skyline representing Louis &amp; Conwell Consultant Group">
+    <div class="overlay">
+      <h1>L&amp;C Consulting</h1>
+      <p>Transformative Growth for Ambitious Organizations</p>
+    </div>
+  </div>
+
+  <!-- Navigation bar after hero -->
+  <nav>
+    <a href="#who">Who We Are</a>
+    <a href="#what">What We Do</a>
+    <a href="#approach">Our Approach</a>
+    <a href="#clients">Who We Work With</a>
+    <a href="#contact">Let’s Work Together</a>
+  </nav>
+
+  <main>
+    <section id="who">
+      <h2>Who We Are</h2>
+      <p>L&amp;C Consulting helps ambitious organizations achieve transformative growth. We combine deep strategy, operational excellence, and cutting-edge digital innovation to solve complex business problems.</p>
+    </section>
+
+    <section id="what">
+      <h2>What We Do</h2>
+      <h3>Strategy &amp; Transformation</h3>
+      <p>Corporate strategy, digital roadmaps, and ESG transformation built for scale.</p>
+      <h3>Operations</h3>
+      <p>Lean execution, supply chain optimization, and procurement excellence.</p>
+      <h3>Technology &amp; Digital</h3>
+      <p>AI, cloud, and cybersecurity solutions to modernize your digital core.</p>
+      <h3>People &amp; Organization</h3>
+      <p>Organizational design, change management, and workforce transformation.</p>
+      <h3>Finance &amp; Risk</h3>
+      <p>Risk management, compliance, and financial transformation consulting.</p>
+      <h3>Customer &amp; Marketing</h3>
+      <p>End-to-end customer journey, digital marketing, and brand strategy.</p>
+      <h3>Sustainability &amp; ESG</h3>
+      <p>Build a greener, more responsible business with our integrated ESG services.</p>
+    </section>
+
+    <section id="approach">
+      <h2>Our Approach</h2>
+      <p>At L&amp;C, we bring the best of boutique flexibility and global consulting rigor. Our teams are built for speed, impact, and innovation—powered by data and guided by purpose.</p>
+      <ul>
+        <li><span class="icons">🔍</span>Data-Driven Decisions</li>
+        <li><span class="icons">🤝</span>Collaborative Pods</li>
+        <li><span class="icons">🌍</span>Global Expertise</li>
+        <li><span class="icons">⚙️</span>AI-Powered Execution</li>
+      </ul>
+    </section>
+
+    <section id="clients">
+      <h2>Who We Work With</h2>
+      <p>We serve global enterprises, high-growth scaleups, and forward-thinking public institutions across industries.</p>
+      <ul>
+        <li>Enterprise Corporations</li>
+        <li>Mid-Market Innovators</li>
+        <li>Governments &amp; NGOs</li>
+        <li>Private Equity</li>
+        <li>Tech-First Startups</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Let’s Work Together</h2>
+      <p>Have a challenge to solve or a vision to accelerate? Let’s connect.</p>
+      <form id="contact-form">
+        <div>
+          <label for="name">Name:</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <div>
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div>
+          <label for="number">Phone Number:</label>
+          <input type="tel" id="number" name="number" required>
+        </div>
+        <div>
+          <label for="message">Inquiry:</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+        </div>
+        <button type="submit">Send Inquiry</button>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2025 L&amp;C Consulting. All rights reserved.</p>
+  </footer>
+  <script>
+    // Handle form submission to create an email
+    document.getElementById('contact-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      var name = document.getElementById('name').value;
+      var email = document.getElementById('email').value;
+      var number = document.getElementById('number').value;
+      var message = document.getElementById('message').value;
+      var subject = encodeURIComponent('Business Inquiry');
+      var body = encodeURIComponent(
+        'Name: ' + name + '\n' +
+        'Email: ' + email + '\n' +
+        'Phone: ' + number + '\n\n' +
+        'Inquiry:\n' + message
+      );
+      // Use mailto to open the user\'s email client with the inquiry
+      window.location.href = 'mailto:bingoray@proton.me?subject=' + subject + '&body=' + body;
+    });
+  </script>
+</body>
+</html>
